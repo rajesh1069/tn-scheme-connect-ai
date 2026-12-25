@@ -7,3 +7,8 @@ __pycache__/
 *.pyc
 *.log
 .streamlit/secrets.toml
+# Local diagnostic and development files
+diagnose_tls.py
+inspect_certificate.py
+schemes_raw.txt
+screenshots/Tn scheme connect AI.png
